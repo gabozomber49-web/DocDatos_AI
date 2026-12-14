@@ -1,0 +1,6 @@
+{
+  "name": "DocuDatos — Consulta de PDF y CSV con Gemini",
+  "description": "Aplicación web ligera para extraer contenido de archivos PDF página por página o analizar reportes CSV con resúmenes estadísticos y consultarlos mediante chat estricto con Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
